@@ -1,0 +1,1 @@
+{"valid":false,"totalCents":0,"errors":["policyNumber must be POL- followed by 8 digits","claimantEmail is invalid","type is not a known claim type","items[0].quantity must be 1 to 1000","items[1].category is not known"]}
