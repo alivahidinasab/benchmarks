@@ -1,0 +1,30 @@
+12:47:24 round 1 rust-default: startup 54 ms, validate 35241
+12:48:27 round 1 rust-step-1: startup 65 ms, validate 54801
+12:49:31 round 1 rust-step-2: startup 69 ms, validate 60117
+12:50:34 round 1 rust-tuned: startup 49 ms, validate 74219
+12:51:38 round 2 rust-step-1: startup 55 ms, validate 51908
+12:52:41 round 2 rust-step-2: startup 53 ms, validate 59584
+12:53:45 round 2 rust-tuned: startup 48 ms, validate 75123
+12:54:48 round 2 rust-default: startup 53 ms, validate 35778
+12:55:52 round 3 rust-step-2: startup 57 ms, validate 57847
+12:56:56 round 3 rust-tuned: startup 62 ms, validate 74469
+12:58:00 round 3 rust-default: startup 60 ms, validate 37304
+12:59:03 round 3 rust-step-1: startup 51 ms, validate 52142
+# Results (median of all rounds)
+
+| | rust-default | rust-step-1 | rust-step-2 | rust-tuned |
+| --- | ---: | ---: | ---: | ---: |
+| rounds | 3 | 3 | 3 | 3 |
+| startup (ms) | 54 | 55 | 57 | 49 |
+| memory after startup (MiB) | 1.4 | 1.3 | 7.2 | 7.3 |
+| peak memory (MiB) | 7.6 | 9.4 | 12.3 | 12.7 |
+| image (MiB) | 117.4 | 116.2 | 116.5 | 115.2 |
+| validate only: max throughput (req/s) | 35,779 | 52,143 | 59,584 | 74,470 |
+| validate only: lowest and highest round | 35,242 - 37,305 | 51,909 - 54,802 | 57,847 - 60,118 | 74,219 - 75,124 |
+| validate only: p50 at a fixed rate (ms) | 0.23 | 0.22 | 0.21 | 0.20 |
+| validate only: p99 at a fixed rate (ms) | 0.36 | 0.34 | 0.32 | 0.31 |
+| validate only: p99.9 at a fixed rate (ms) | 0.46 | 0.43 | 0.42 | 0.44 |
+| validate only: app CPU at max (%) | 201 | 199 | 200 | 198 |
+| validate only: db CPU at max (%) | 0 | 0 | 0 | 0 |
+| validate only: load CPU at max (%) | 119 | 138 | 142 | 155 |
+| validate only: failed requests | 0 | 0 | 0 | 0 |

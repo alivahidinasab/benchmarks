@@ -1,0 +1,157 @@
+{
+  "dotnet-default": {
+    "rounds": 5,
+    "startup (ms)": 341,
+    "memory after startup (MiB)": 21.36328125,
+    "peak memory (MiB)": 77.859375,
+    "image (MiB)": 374.49878692626953,
+    "validate only: max throughput (req/s)": 63007.994292713774,
+    "validate only: lowest and highest round": [
+      55173.45445266852,
+      64535.85307690592
+    ],
+    "validate only: p50 at a fixed rate (ms)": 0.242669,
+    "validate only: p99 at a fixed rate (ms)": 0.934925,
+    "validate only: p99.9 at a fixed rate (ms)": 1.546084,
+    "validate only: app CPU at max (%)": 195.62,
+    "validate only: db CPU at max (%)": 0.03,
+    "validate only: load CPU at max (%)": 106.14,
+    "validate only: failed requests": 0,
+    "validate and insert: max throughput (req/s)": 9906.712701232103,
+    "validate and insert: lowest and highest round": [
+      9189.498404196169,
+      10340.677759012513
+    ],
+    "validate and insert: p50 at a fixed rate (ms)": 2.2027959999999998,
+    "validate and insert: p99 at a fixed rate (ms)": 4.206378,
+    "validate and insert: p99.9 at a fixed rate (ms)": 20.977237,
+    "validate and insert: app CPU at max (%)": 124.12,
+    "validate and insert: db CPU at max (%)": 231.14,
+    "validate and insert: load CPU at max (%)": 40.13,
+    "validate and insert: failed requests": 0
+  },
+  "rust-default": {
+    "rounds": 5,
+    "startup (ms)": 51,
+    "memory after startup (MiB)": 1.3203125,
+    "peak memory (MiB)": 12.50390625,
+    "image (MiB)": 117.41732120513916,
+    "validate only: max throughput (req/s)": 39141.77201793286,
+    "validate only: lowest and highest round": [
+      35082.338778464604,
+      40963.91417627396
+    ],
+    "validate only: p50 at a fixed rate (ms)": 0.225914,
+    "validate only: p99 at a fixed rate (ms)": 0.36845500000000003,
+    "validate only: p99.9 at a fixed rate (ms)": 0.470103,
+    "validate only: app CPU at max (%)": 199.71,
+    "validate only: db CPU at max (%)": 0.04,
+    "validate only: load CPU at max (%)": 119.84,
+    "validate only: failed requests": 0,
+    "validate and insert: max throughput (req/s)": 8331.024272936462,
+    "validate and insert: lowest and highest round": [
+      7803.675740276951,
+      8540.737816580786
+    ],
+    "validate and insert: p50 at a fixed rate (ms)": 2.190201,
+    "validate and insert: p99 at a fixed rate (ms)": 3.359517,
+    "validate and insert: p99.9 at a fixed rate (ms)": 20.172057,
+    "validate and insert: app CPU at max (%)": 134.77,
+    "validate and insert: db CPU at max (%)": 195.69,
+    "validate and insert: load CPU at max (%)": 31.61,
+    "validate and insert: failed requests": 0
+  },
+  "dotnet-tuned": {
+    "rounds": 5,
+    "startup (ms)": 342,
+    "memory after startup (MiB)": 21.1171875,
+    "peak memory (MiB)": 95.1328125,
+    "image (MiB)": 374.4988498687744,
+    "validate only: max throughput (req/s)": 66078.57321538159,
+    "validate only: lowest and highest round": [
+      55577.587675114155,
+      67696.34896335026
+    ],
+    "validate only: p50 at a fixed rate (ms)": 0.242819,
+    "validate only: p99 at a fixed rate (ms)": 0.384092,
+    "validate only: p99.9 at a fixed rate (ms)": 1.292191,
+    "validate only: app CPU at max (%)": 190.73,
+    "validate only: db CPU at max (%)": 0.03,
+    "validate only: load CPU at max (%)": 111.64,
+    "validate only: failed requests": 0,
+    "validate and insert: max throughput (req/s)": 11127.418177595478,
+    "validate and insert: lowest and highest round": [
+      10317.29567471172,
+      11369.414653095095
+    ],
+    "validate and insert: p50 at a fixed rate (ms)": 2.184434,
+    "validate and insert: p99 at a fixed rate (ms)": 25.956898,
+    "validate and insert: p99.9 at a fixed rate (ms)": 90.269606,
+    "validate and insert: app CPU at max (%)": 116.69,
+    "validate and insert: db CPU at max (%)": 199.21,
+    "validate and insert: load CPU at max (%)": 45.79,
+    "validate and insert: failed requests": 0
+  },
+  "rust-tuned": {
+    "rounds": 5,
+    "startup (ms)": 50,
+    "memory after startup (MiB)": 7.25,
+    "peak memory (MiB)": 26.4296875,
+    "image (MiB)": 115.21497631072998,
+    "validate only: max throughput (req/s)": 82809.79863221856,
+    "validate only: lowest and highest round": [
+      73125.0032986663,
+      83590.07183092859
+    ],
+    "validate only: p50 at a fixed rate (ms)": 0.196226,
+    "validate only: p99 at a fixed rate (ms)": 0.312263,
+    "validate only: p99.9 at a fixed rate (ms)": 0.40051699999999996,
+    "validate only: app CPU at max (%)": 197.32,
+    "validate only: db CPU at max (%)": 0.04,
+    "validate only: load CPU at max (%)": 156.5,
+    "validate only: failed requests": 0,
+    "validate and insert: max throughput (req/s)": 12018.172587583551,
+    "validate and insert: lowest and highest round": [
+      10122.099466907253,
+      12094.397492385651
+    ],
+    "validate and insert: p50 at a fixed rate (ms)": 2.1837839999999997,
+    "validate and insert: p99 at a fixed rate (ms)": 24.346236,
+    "validate and insert: p99.9 at a fixed rate (ms)": 78.952894,
+    "validate and insert: app CPU at max (%)": 90.62,
+    "validate and insert: db CPU at max (%)": 217.29,
+    "validate and insert: load CPU at max (%)": 40.58,
+    "validate and insert: failed requests": 0
+  },
+  "dotnet-aot-tuned": {
+    "rounds": 5,
+    "startup (ms)": 71,
+    "memory after startup (MiB)": 15.90234375,
+    "peak memory (MiB)": 68.32421875,
+    "image (MiB)": 243.82171249389648,
+    "validate only: max throughput (req/s)": 51230.20401550453,
+    "validate only: lowest and highest round": [
+      44866.55728232935,
+      53791.605816657895
+    ],
+    "validate only: p50 at a fixed rate (ms)": 0.259826,
+    "validate only: p99 at a fixed rate (ms)": 0.40766199999999997,
+    "validate only: p99.9 at a fixed rate (ms)": 0.909701,
+    "validate only: app CPU at max (%)": 198.14,
+    "validate only: db CPU at max (%)": 0.04,
+    "validate only: load CPU at max (%)": 88.65,
+    "validate only: failed requests": 0,
+    "validate and insert: max throughput (req/s)": 10502.863477538463,
+    "validate and insert: lowest and highest round": [
+      9864.845043967816,
+      10726.574238208274
+    ],
+    "validate and insert: p50 at a fixed rate (ms)": 2.186619,
+    "validate and insert: p99 at a fixed rate (ms)": 19.664091000000003,
+    "validate and insert: p99.9 at a fixed rate (ms)": 26.554116999999998,
+    "validate and insert: app CPU at max (%)": 120.53,
+    "validate and insert: db CPU at max (%)": 203.75,
+    "validate and insert: load CPU at max (%)": 42.27,
+    "validate and insert: failed requests": 0
+  }
+}

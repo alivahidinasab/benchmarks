@@ -1,0 +1,12 @@
+# .NET 11, Native AOT: the same source, compiled ahead of time to a native binary, with the settings of the tuned variant.
+FROM mcr.microsoft.com/dotnet/sdk:11.0 AS build
+RUN apt-get update && apt-get install -y --no-install-recommends clang zlib1g-dev && rm -rf /var/lib/apt/lists/*
+WORKDIR /src
+COPY Claims.csproj Program.cs ./
+RUN dotnet publish -c Release -r linux-x64 -p:PublishAot=true -p:OptimizationPreference=Speed -p:IlcInstructionSet=x86-64-v3 -o /app
+
+FROM mcr.microsoft.com/dotnet/runtime-deps:11.0
+WORKDIR /app
+COPY --from=build /app/Claims .
+ENV ASPNETCORE_HTTP_PORTS=8080 DB_OPTIONS="No Reset On Close=true" DOTNET_gcServer=0
+ENTRYPOINT ["./Claims"]

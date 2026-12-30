@@ -1,0 +1,78 @@
+{
+  "rust-default": {
+    "rounds": 3,
+    "startup (ms)": 54,
+    "memory after startup (MiB)": 1.359375,
+    "peak memory (MiB)": 7.63671875,
+    "image (MiB)": 117.41732120513916,
+    "validate only: max throughput (req/s)": 35778.967687001474,
+    "validate only: lowest and highest round": [
+      35241.844158510256,
+      37304.79928901272
+    ],
+    "validate only: p50 at a fixed rate (ms)": 0.229781,
+    "validate only: p99 at a fixed rate (ms)": 0.363041,
+    "validate only: p99.9 at a fixed rate (ms)": 0.461615,
+    "validate only: app CPU at max (%)": 201.0,
+    "validate only: db CPU at max (%)": 0.05,
+    "validate only: load CPU at max (%)": 119.22,
+    "validate only: failed requests": 0
+  },
+  "rust-step-1": {
+    "rounds": 3,
+    "startup (ms)": 55,
+    "memory after startup (MiB)": 1.34765625,
+    "peak memory (MiB)": 9.3671875,
+    "image (MiB)": 116.24610137939453,
+    "validate only: max throughput (req/s)": 52142.660984773174,
+    "validate only: lowest and highest round": [
+      51908.56457025495,
+      54801.69190020072
+    ],
+    "validate only: p50 at a fixed rate (ms)": 0.21856499999999998,
+    "validate only: p99 at a fixed rate (ms)": 0.34074499999999996,
+    "validate only: p99.9 at a fixed rate (ms)": 0.42963,
+    "validate only: app CPU at max (%)": 198.96,
+    "validate only: db CPU at max (%)": 0.02,
+    "validate only: load CPU at max (%)": 138.41,
+    "validate only: failed requests": 0
+  },
+  "rust-step-2": {
+    "rounds": 3,
+    "startup (ms)": 57,
+    "memory after startup (MiB)": 7.20703125,
+    "peak memory (MiB)": 12.33984375,
+    "image (MiB)": 116.4565372467041,
+    "validate only: max throughput (req/s)": 59584.249510127884,
+    "validate only: lowest and highest round": [
+      57847.06714235071,
+      60117.69165743918
+    ],
+    "validate only: p50 at a fixed rate (ms)": 0.211951,
+    "validate only: p99 at a fixed rate (ms)": 0.317578,
+    "validate only: p99.9 at a fixed rate (ms)": 0.415964,
+    "validate only: app CPU at max (%)": 199.96,
+    "validate only: db CPU at max (%)": 0.02,
+    "validate only: load CPU at max (%)": 142.35,
+    "validate only: failed requests": 0
+  },
+  "rust-tuned": {
+    "rounds": 3,
+    "startup (ms)": 49,
+    "memory after startup (MiB)": 7.30859375,
+    "peak memory (MiB)": 12.69921875,
+    "image (MiB)": 115.21497631072998,
+    "validate only: max throughput (req/s)": 74469.5831115788,
+    "validate only: lowest and highest round": [
+      74219.18099721771,
+      75123.95277225235
+    ],
+    "validate only: p50 at a fixed rate (ms)": 0.204983,
+    "validate only: p99 at a fixed rate (ms)": 0.31419899999999995,
+    "validate only: p99.9 at a fixed rate (ms)": 0.438973,
+    "validate only: app CPU at max (%)": 197.6,
+    "validate only: db CPU at max (%)": 0.03,
+    "validate only: load CPU at max (%)": 155.21,
+    "validate only: failed requests": 0
+  }
+}

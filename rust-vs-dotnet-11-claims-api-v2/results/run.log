@@ -1,0 +1,52 @@
+11:57:51 round 1 dotnet-default: startup 299 ms, validate 63007 claims 9906
+11:59:52 round 1 rust-default: startup 50 ms, validate 40941 claims 8540
+12:01:53 round 1 dotnet-tuned: startup 354 ms, validate 66078 claims 11289
+12:03:55 round 1 rust-tuned: startup 48 ms, validate 83441 claims 12094
+12:05:56 round 1 dotnet-aot-tuned: startup 71 ms, validate 52159 claims 10502
+12:07:57 round 2 rust-default: startup 49 ms, validate 40963 claims 8535
+12:09:58 round 2 dotnet-tuned: startup 342 ms, validate 66143 claims 11127
+12:11:59 round 2 rust-tuned: startup 60 ms, validate 83590 claims 12018
+12:14:01 round 2 dotnet-aot-tuned: startup 71 ms, validate 53791 claims 10726
+12:16:02 round 2 dotnet-default: startup 341 ms, validate 64458 claims 10340
+12:18:03 round 3 dotnet-tuned: startup 274 ms, validate 67696 claims 11369
+12:20:04 round 3 rust-tuned: startup 50 ms, validate 82809 claims 12064
+12:22:05 round 3 dotnet-aot-tuned: startup 69 ms, validate 51230 claims 10624
+12:24:05 round 3 dotnet-default: startup 287 ms, validate 64535 claims 10318
+12:26:07 round 3 rust-default: startup 51 ms, validate 39141 claims 7803
+12:28:09 round 4 rust-tuned: startup 52 ms, validate 75711 claims 10122
+12:30:10 round 4 dotnet-aot-tuned: startup 105 ms, validate 45140 claims 9864
+12:32:11 round 4 dotnet-default: startup 428 ms, validate 55173 claims 9189
+12:34:12 round 4 rust-default: startup 54 ms, validate 35082 claims 8331
+12:36:14 round 4 dotnet-tuned: startup 358 ms, validate 55577 claims 10317
+12:38:15 round 5 dotnet-aot-tuned: startup 82 ms, validate 44866 claims 10071
+12:40:16 round 5 dotnet-default: startup 358 ms, validate 56207 claims 9252
+12:42:17 round 5 rust-default: startup 57 ms, validate 37804 claims 8185
+12:44:18 round 5 dotnet-tuned: startup 337 ms, validate 56525 claims 10506
+12:46:19 round 5 rust-tuned: startup 49 ms, validate 73125 claims 11458
+# Results (median of all rounds)
+
+| | dotnet-default | rust-default | dotnet-tuned | rust-tuned | dotnet-aot-tuned |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| rounds | 5 | 5 | 5 | 5 | 5 |
+| startup (ms) | 341 | 51 | 342 | 50 | 71 |
+| memory after startup (MiB) | 21.4 | 1.3 | 21.1 | 7.2 | 15.9 |
+| peak memory (MiB) | 77.9 | 12.5 | 95.1 | 26.4 | 68.3 |
+| image (MiB) | 374.5 | 117.4 | 374.5 | 115.2 | 243.8 |
+| validate only: max throughput (req/s) | 63,008 | 39,142 | 66,079 | 82,810 | 51,230 |
+| validate only: lowest and highest round | 55,173 - 64,536 | 35,082 - 40,964 | 55,578 - 67,696 | 73,125 - 83,590 | 44,867 - 53,792 |
+| validate only: p50 at a fixed rate (ms) | 0.24 | 0.23 | 0.24 | 0.20 | 0.26 |
+| validate only: p99 at a fixed rate (ms) | 0.93 | 0.37 | 0.38 | 0.31 | 0.41 |
+| validate only: p99.9 at a fixed rate (ms) | 1.55 | 0.47 | 1.29 | 0.40 | 0.91 |
+| validate only: app CPU at max (%) | 196 | 200 | 191 | 197 | 198 |
+| validate only: db CPU at max (%) | 0 | 0 | 0 | 0 | 0 |
+| validate only: load CPU at max (%) | 106 | 120 | 112 | 156 | 89 |
+| validate only: failed requests | 0 | 0 | 0 | 0 | 0 |
+| validate and insert: max throughput (req/s) | 9,907 | 8,331 | 11,127 | 12,018 | 10,503 |
+| validate and insert: lowest and highest round | 9,189 - 10,341 | 7,804 - 8,541 | 10,317 - 11,369 | 10,122 - 12,094 | 9,865 - 10,727 |
+| validate and insert: p50 at a fixed rate (ms) | 2.20 | 2.19 | 2.18 | 2.18 | 2.19 |
+| validate and insert: p99 at a fixed rate (ms) | 4.21 | 3.36 | 25.96 | 24.35 | 19.66 |
+| validate and insert: p99.9 at a fixed rate (ms) | 20.98 | 20.17 | 90.27 | 78.95 | 26.55 |
+| validate and insert: app CPU at max (%) | 124 | 135 | 117 | 91 | 121 |
+| validate and insert: db CPU at max (%) | 231 | 196 | 199 | 217 | 204 |
+| validate and insert: load CPU at max (%) | 40 | 32 | 46 | 41 | 42 |
+| validate and insert: failed requests | 0 | 0 | 0 | 0 | 0 |
